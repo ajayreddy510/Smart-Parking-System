@@ -1,6 +1,17 @@
 # Smart Parking System
 
-A modern Flutter application designed to help users find and manage parking spaces using real-time location services and Firebase backend.
+<div align="center">
+  <img src="assets/images/smart_park_logo.png" alt="Smart Park Logo" width="300" />
+  
+  A modern Flutter application designed to help users find and manage parking spaces using real-time location services and Firebase backend.
+
+  ![Flutter](https://img.shields.io/badge/Flutter-3.9.0+-blue?style=flat-square&logo=flutter)
+  ![Dart](https://img.shields.io/badge/Dart-3.0+-blue?style=flat-square&logo=dart)
+  ![Firebase](https://img.shields.io/badge/Firebase-Integrated-orange?style=flat-square&logo=firebase)
+  ![License](https://img.shields.io/badge/License-MIT-green?style=flat-square)
+</div>
+
+---
 
 ## Features
 
@@ -52,14 +63,14 @@ A modern Flutter application designed to help users find and manage parking spac
 - **Geolocator**: GPS and location services
 - **Geocoding**: Address conversion and location services
 
-## Getting Started
+## Installation
 
 ### Prerequisites
 - Flutter SDK (3.9.0 or higher)
 - Firebase project setup
 - Android Studio or Xcode for mobile development
 
-### Installation
+### Installation Steps
 
 1. Clone the repository:
 ```bash
@@ -79,8 +90,31 @@ flutter pub get
 
 4. Run the application:
 ```bash
-flutter run
+# Run on Android
+flutter run -d android
+
+# Run on iOS
+flutter run -d ios
+
+# Run on Web
+flutter run -d web
 ```
+
+## Screenshots & App Interface
+
+The application includes the following key screens:
+
+| Feature | Description |
+|---------|-------------|
+| **Login Screen** | Secure Firebase authentication with email/password |
+| **Home Screen** | Dashboard showing nearby parking locations and availability |
+| **Map View** | Interactive map displaying parking spots with real-time locations |
+| **Parking Details** | Detailed information about selected parking including rates and reviews |
+| **Booking Screen** | Reserve parking spaces with date/time selection |
+| **My Bookings** | View active and past reservations |
+| **Profile Screen** | Manage user account and preferences |
+
+---
 
 ## Project Structure
 
