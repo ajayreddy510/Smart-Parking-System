@@ -10,6 +10,40 @@ A modern Flutter application designed to help users find and manage parking spac
 - **Firebase Integration**: Cloud-based data storage with Firestore
 - **Multi-platform Support**: Works on Android, iOS, Web, Linux, macOS, and Windows
 
+## Expected Results & Functionality
+
+### User-Facing Features:
+1. **Authentication Results**
+   - Users can create accounts and log in securely
+   - Session management and user profile persistence
+   
+2. **Location-Based Parking Search**
+   - Real-time GPS location tracking (with user permission)
+   - Display of nearby parking locations on an interactive map
+   - Distance calculations to each parking spot
+   
+3. **Parking Information Display**
+   - Availability status (available/occupied spaces)
+   - Parking rates and pricing information
+   - Operating hours and special conditions
+   - User reviews and ratings
+   
+4. **Reservation & Booking**
+   - Reserve parking spaces in advance
+   - Real-time availability updates
+   - Payment processing integration
+   
+5. **User Management**
+   - View booking history
+   - Manage saved locations
+   - Receive notifications for reservations and availability
+
+### Data Results:
+- Real-time parking space availability data stored in Firestore
+- User location history and preferences
+- Booking transactions and history
+- Analytics on parking usage patterns
+
 ## Technologies Used
 
 - **Flutter 3.9.0+**: Cross-platform mobile development framework
